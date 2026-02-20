@@ -1,0 +1,16 @@
+{
+    "patterns": [
+      "default:safe",
+      "default:caution"
+    ],
+    "additionalPatterns": [
+      "docs",
+      "example"
+    ],
+    "ignorePatterns": [
+      "LICENSE"
+    ],
+    "no-dirs": true,
+    "run": true
+  }
+  

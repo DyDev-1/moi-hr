@@ -1,0 +1,17 @@
+
+<template>
+    <svg class="default_color" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M25 6H9a3 3 0 0 0-3 3v22a3 3 0 0 0 3 3h30a3 3 0 0 0 3-3v-7M24 34v8m-10 0h20m3-24V6m-5 5l5-5l5 5"></path></svg>
+  </template>
+  
+  <script>
+  export default {
+    name: 'Export'
+  }
+  </script>
+  <style scoped>
+   .default_color{
+      width: 20px;
+       margin-left: 0.2rem;
+       margin-right: 0.2rem;
+    }
+    </style>

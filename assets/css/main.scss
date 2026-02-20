@@ -1,0 +1,45 @@
+// fonts
+@font-face {
+    font-family: 'Hanuman-Regular';
+    src: url('@/assets/fonts/HanumanRegular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+@font-face {
+    font-family: 'Hanuman-Bold';
+    src: url('@/assets/fonts/Hanuman-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+@font-face {
+    font-family: 'Moul-Regular';
+    src: url('@/assets/fonts/Moul-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+@font-face {
+    font-family: 'PublicSans-Regular';
+    src: url('@/assets/fonts/PublicSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+
+
+/* assets/css/global.css */
+
+body *{
+  h1{
+    font-family: 'Hanuman-Bold';
+  }
+  
+  p{
+    font-family: 'Hanuman-Regular';
+  }
+  font-family: 'Hanuman-Regular';
+  ::placeholder {
+    font-family: 'Hanuman-Regular';
+    font-size: 16px; /* Adjust font size if needed */
+    color: #a0a0a0; /* Adjust placeholder text color if needed */
+  }
+  }
